@@ -1,0 +1,117 @@
+[
+  {
+    "page": "barlo.html",
+    "type": "video",
+    "sources": [
+      "static/video/barlo/barlo_commentary_01.mp4"
+    ]
+  },
+  {
+    "page": "barlo.html",
+    "type": "video",
+    "sources": [
+      "static/video/barlo/barlo_news_desk.mp4"
+    ]
+  },
+  {
+    "page": "barlo.html",
+    "type": "video",
+    "sources": [
+      "static/video/barlo/barlo_outtake.mp4"
+    ]
+  },
+  {
+    "page": "custom_merch.html",
+    "type": "image",
+    "source": "static/Photos/Merch/hero_signage.jpg"
+  },
+  {
+    "page": "custom_merch.html",
+    "type": "image",
+    "source": "static/Photos/Merch/tee_sign.jpg"
+  },
+  {
+    "page": "custom_merch.html",
+    "type": "image",
+    "source": "static/Photos/Merch/course_sign.jpg"
+  },
+  {
+    "page": "custom_merch.html",
+    "type": "image",
+    "source": "static/Photos/Merch/bag_tags.jpg"
+  },
+  {
+    "page": "custom_merch.html",
+    "type": "image",
+    "source": "static/Photos/Merch/minis.jpg"
+  },
+  {
+    "page": "custom_merch.html",
+    "type": "image",
+    "source": "static/Photos/Merch/trophies.jpg"
+  },
+  {
+    "page": "custom_merch.html",
+    "type": "image",
+    "source": "static/Photos/Merch/cutouts.jpg"
+  },
+  {
+    "page": "custom_merch.html",
+    "type": "image",
+    "source": "static/Photos/Merch/gallery_01.jpg"
+  },
+  {
+    "page": "custom_merch.html",
+    "type": "image",
+    "source": "static/Photos/Merch/gallery_02.jpg"
+  },
+  {
+    "page": "custom_merch.html",
+    "type": "image",
+    "source": "static/Photos/Merch/gallery_03.jpg"
+  },
+  {
+    "page": "custom_merch.html",
+    "type": "image",
+    "source": "static/Photos/Merch/gallery_04.jpg"
+  },
+  {
+    "page": "robot.html",
+    "type": "image",
+    "source": "static/Photos/Characters/CHAR_KEY_main.jpg"
+  },
+  {
+    "page": "robot.html",
+    "type": "image",
+    "source": "static/Photos/Characters/CHAR_KEY_01.jpg"
+  },
+  {
+    "page": "robot.html",
+    "type": "image",
+    "source": "static/Photos/Characters/CHAR_KEY_02.jpg"
+  },
+  {
+    "page": "robot.html",
+    "type": "image",
+    "source": "static/Photos/Characters/CHAR_KEY_03.jpg"
+  },
+  {
+    "page": "robot.html",
+    "type": "image",
+    "source": "static/Photos/Characters/CHAR_KEY_04.jpg"
+  },
+  {
+    "page": "willie.html",
+    "type": "video",
+    "sources": [
+      "static/video/willie/willie_chaos.mp4"
+    ]
+  },
+  {
+    "page": "willie.html",
+    "type": "video",
+    "sources": [
+      "static/video/willie/willie_micd_up.mp4"
+    ]
+  }
+]

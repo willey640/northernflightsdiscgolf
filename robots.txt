@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: 
+Allow: /
+Sitemap: https://www.northernflightsdiscgolf.ca/sitemap.xml
