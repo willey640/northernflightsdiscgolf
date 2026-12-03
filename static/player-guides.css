@@ -1,0 +1,35 @@
+.site-updated .player-guide {
+  max-width: 850px;
+  text-align: left;
+}
+
+.player-guide .guide-intro {
+  font-size: 1.2rem;
+  color: #425e51;
+}
+
+.player-guide .guide-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1.5rem 0 2rem;
+  border-radius: 10px;
+}
+
+.player-guide .guide-art-portrait {
+  max-width: 300px;
+}
+
+.player-guide h2 {
+  margin-top: 1.8rem;
+  color: #173f32;
+}
+
+.player-guide li {
+  margin-bottom: .75rem;
+}
+
+.player-guide a:not(.refresh-button) {
+  color: #0d6c75;
+  text-decoration: underline;
+}
