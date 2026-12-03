@@ -15,7 +15,7 @@ Commit source edits and generated root HTML files. GitHub Pages serves committed
 
 - Shared header, navigation, and footer: `partials/`.
 - Homepage, current event notice, and historical events: `content/home.html`, `content/events.html`, and `content/past-events.html`.
-- Seven original announcements and their dates: `content/news/posts.json`. The homepage shows the first three; all have full article pages.
+- Announcements, articles, and their dates: `content/news/posts.json`. The homepage shows the first three; all have full article pages.
 - Shared layout styles: `static/site-refresh.css`; accessible navigation: `script.js`.
 - Other content pages: edit root HTML, then rebuild to synchronize layout and metadata.
 - Original media remains in place. Smaller homepage/news images are in `static/optimized/`.
