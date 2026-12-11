@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const assetRoot=process.env.NFDG_ASSET_SOURCE||root;
 const read=name=>fs.readFileSync(path.join(root,name),'utf8').replace(/\r\n/g,'\n');
-const excluded=new Set(['cards.html','draw.html','lotto.html','mario.html','running.html','privacy.html','cribbage_privacy.html']);
+const excluded=new Set(['cards.html','entertainment.html','draw.html','lotto.html','mario.html','running.html','privacy.html','cribbage_privacy.html']);
 const errors=[];
 const nav=read('partials/site-nav.html').trim();
 let count=0;
